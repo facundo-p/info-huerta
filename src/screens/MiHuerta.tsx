@@ -188,7 +188,7 @@ export function MiHuerta() {
   const acomoda = hayLista && acomodando
 
   return (
-    <div className={acomoda ? 'pantalla pantalla--acomodando' : 'pantalla'}>
+    <div className="pantalla">
       <Header
         titulo={
           // siempre botón, aunque haya una sola: es la puerta para sumar otra
